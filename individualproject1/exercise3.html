@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A student-created guide to Astoria Park in Queens, New York.">
+    <title>Contact Form | Astoria Park Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body data-page="exercise3">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <a class="brand" href="index.html" aria-label="Astoria Park home">
+        <span class="brand-mark" aria-hidden="true">AP</span>
+        <span class="brand-text">ASTORIA <span>PARK GUIDE</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true">☰</span>
+        <span class="sr-only">Toggle navigation</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html" data-page="home">Home</a>
+        <a href="history.html" data-page="history">History</a>
+        <a href="waterfront.html" data-page="waterfront">Waterfront</a>
+        <a href="recreation.html" data-page="recreation">Recreation</a>
+        <a href="facilities.html" data-page="facilities">Facilities</a>
+        <a href="visit.html" data-page="visit">Plan a Visit</a>
+        <a href="about.html" data-page="about">About</a>
+        <a href="exercise3.html" data-page="exercise3">Contact Form</a>
+    </nav>
+</header>
+<main id="main" class="section form-page"><h1>Send a message</h1>
+<form class="contact-form" action="#" method="post" id="contact-form"><label for="name">Your name</label>
+    <input id="name" name="name" type="text" autocomplete="name" required>
+    <label for="email">Your email</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+    <label for="topic">Message topic</label>
+    <select id="topic" name="topic" required>
+        <option value="">Choose a topic</option>
+        <option value="park">Park information</option>
+        <option value="website">Website feedback</option>
+        <option value="other">Other</option></select>
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="6" required></textarea>
+    <button class="button button-dark" type="submit">Preview submission</button>
+</form>
+</main>
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div>
+            <a class="footer-brand" href="index.html">ASTORIA PARK GUIDE</a>
+            <p>A guide to exploring Astoria Park in Queens, New York.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="references.html">References</a>
+            <a href="rubric.html">Rubric Documentation</a>
+            <a href="about.html">About &amp; Contact</a>
+        </nav>
+    </div>
+    <p class="copyright">ISTE 240 Individual Project</p>
+</footer>
+</body>
+</html>
