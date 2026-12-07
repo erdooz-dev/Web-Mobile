@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="EX04.css">
+    <script src="EX04.js" defer></script>
+
+    <title>Eric Mahat - ISTE240 Exercise 04</title>
+</head>
+
+<body onload="clearWelcomeStudent();">
+
+    <header>
+        <h1>ISTE240 Exercise 04 - JavaScript Part 1</h1>
+
+        <nav>
+            <button type="button" onclick="toggleMenu()" class="menuButton">Menu</button>
+            <div id="menuLinks" class="menuLinks">
+                <a href="https://www.rit.edu/">RIT</a>
+                <a href="https://www.rit.edu/graduateschool/">RIT Graduate School</a>
+                <a href="https://www.rit.edu/recreationwellness/intramurals">RIT Intramurals</a>
+                <a href="https://people.rit.edu/~em5694/Homepage/">Exercise 01</a>
+                <a href="https://people.rit.edu/~em5694/Ex02/index.php">Exercise 02</a>
+                <a href="../dhtml.php">DHTML Page</a>
+            </div>
+        </nav>
+    </header>
+
+    <!--Function 4a-->
+    <div class="borderLine">
+        <h2>4A - Light Bulb Toggle</h2>
+
+        <img id="bulbImage" src="images/lightbulb_off.png" alt="Light bulb turned off">
+
+        <p id="message">Click the button to turn on the light.</p>
+
+        <button type="button" onclick="toggleBulb()">
+            Turn Light On / Off
+        </button>
+    </div>
+
+    <!--Function 4b-->
+    <div class="borderLine">
+        <h2>4B - Campus Welcome Generator</h2>
+
+        <p>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname">
+            <span class="Asterisk"> *</span>
+        </p>
+
+        <p>
+            <label for="major">Major:</label>
+            <input type="text" id="major">
+        </p>
+
+        <button type="button" onclick="welcomeStudent()">Generate Welcome Message</button>
+        <button type="button" onclick="clearWelcomeStudent()">Clear</button>
+
+        <p id="welcomeOutput"></p>
+    </div>
+
+    <!--Function 4c-->
+    <div class="borderLine">
+        <h2>4C - Study Hours Advisor</h2>
+
+        <p>
+            <label for="studyHours">Study Hours Per Week:</label>
+            <input type="number" id="studyHours" min="0">
+        </p>
+
+        <button type="button" onclick="studyAdvisor()">Check Study Advice</button>
+
+        <p id="studyOutput"></p>
+    </div>
+
+    <!--Function 4d-->
+    <div class="borderLine">
+        <h2>4D - Theme Color Selector</h2>
+
+        <select id="themeColor">
+            <option value="clear">CLEAR</option>
+            <option value="lightblue">Light Blue</option>
+            <option value="lightgreen">Light Green</option>
+            <option value="lightyellow">Light Yellow</option>
+            <option value="lightpink">Light Pink</option>
+            <option value="lavender">Lavender</option>
+            <option value="lightgray">Light Gray</option>
+        </select>
+
+        <button type="button" onclick="themeSelector()">Apply Theme Color</button>
+
+        <p id="themeOutput">Selected Theme Color: CLEAR</p>
+    </div>
+
+    <!--Function 4e-->
+    <div class="borderLine">
+        <h2>4E - GPA Recognition Tool</h2>
+
+        <p>
+            <label for="gpa">GPA:</label>
+            <input type="number" id="gpa" min="0" max="4" step="0.01">
+        </p>
+
+        <button type="button" onclick="gpaRecognition()">Check Academic Status</button>
+        <button type="button" onclick="clearGPARecognition()">Clear</button>
+
+        <p id="gpaOutput"></p>
+    </div>
+
+    <!--Funciton 4f-->
+    <div class="borderLine">
+        <h2>4F - Tuition Estimator</h2>
+
+        <p>
+            <label for="credits">Credits:</label>
+            <input type="number" id="credits" min="0" step="1">
+        </p>
+
+        <p>
+            <label for="cost">Cost Per Credit:</label>
+            <input type="number" id="cost" min="0" step="0.01">
+        </p>
+
+        <button type="button" onclick="tuitionEstimator()">Calculate Tuition</button>
+        <button type="button" onclick="clearTuitionCosts()">Clear</button>
+
+        <p id="tuitionOutput"></p>
+    </div>
+
+    <footer>
+        <p>Last Updated: 2026-10-08</p>
+        <p>Page 1 of 1</p>
+
+        <a href="https://validator.w3.org/nu/?doc=https%3A%2F%2Fpeople.rit.edu%2F~em5694%2FEX04%2FEX04.html">
+            HTML Validator
+        </a>
+        
+        <a href="https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fpeople.rit.edu%2F%7Eem5694%2FEX04%2FEX04.html&profile=css3svg&usermedium=all&warning=1&vextwarning=&lang=en">
+            CSS Validator
+        </a>
+        
+    </footer>
+
+</body>
+</html>

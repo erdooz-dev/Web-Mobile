@@ -1,0 +1,98 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 20px;
+    line-height: 1.5;
+}
+
+h1 {
+    font-weight: 500;
+}
+
+h2 {
+    font-weight: 400;
+}
+
+.borderLine {
+    border: 5px solid black;
+    max-width: 500px;
+    margin: 20px 0;
+    padding: 20px;
+}
+
+.borderLine img {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 15px 0 20px;
+}
+
+label {
+    display: inline-block;
+}
+
+input {
+    padding: 4px;
+}
+
+.Asterisk {
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+button,
+select {
+    font-family: inherit;
+}
+
+nav {
+    margin-bottom: 20px;
+}
+
+.menuButton {
+    padding: 6px 12px;
+}
+
+.menuLinks {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.menuLinks.showMenu {
+    display: flex;
+}
+
+.menuLinks a {
+    width: fit-content;
+}
+
+footer {
+    max-width: 500px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+
+    .borderLine {
+        max-width: none;
+        padding: 15px;
+    }
+
+    .borderLine img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 0;
+    }
+}
