@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustration of a pepperoni pizza">
+ <rect width="640" height="360" rx="24" fill="#efe0c9"/><ellipse cx="320" cy="185" rx="245" ry="145" fill="#8e4a27"/><ellipse cx="320" cy="170" rx="230" ry="137" fill="#e6ad4c"/><ellipse cx="320" cy="166" rx="211" ry="120" fill="#c94a2e"/><ellipse cx="320" cy="163" rx="198" ry="108" fill="#f3d27a"/>
+ <g fill="#a83220" stroke="#f7d9a0" stroke-width="5"><circle cx="220" cy="115" r="25"/><circle cx="330" cy="105" r="25"/><circle cx="430" cy="150" r="25"/><circle cx="270" cy="205" r="25"/><circle cx="385" cy="220" r="25"/><circle cx="165" cy="180" r="22"/></g>
+ <g fill="#435b3b"><ellipse cx="280" cy="140" rx="8" ry="17" transform="rotate(35 280 140)"/><ellipse cx="370" cy="140" rx="8" ry="17" transform="rotate(-35 370 140)"/><ellipse cx="220" cy="220" rx="8" ry="17"/><ellipse cx="455" cy="205" rx="8" ry="17"/></g>
+</svg>

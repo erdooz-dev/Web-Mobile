@@ -1,0 +1,121 @@
+/* pizza-flex.css */
+/* Completely new layout using Flexbox + CSS Grid */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arsenal;
+    background: #f4f1ea;
+    color: #333;
+}
+
+/* Page wrapper */
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+}
+
+/* Main card */
+.card {
+    width: 100%;
+    max-width: 900px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    padding: 30px;
+}
+
+/* Header */
+.card h1 {
+    text-align: center;
+    color: #962709;
+    margin-bottom: 25px;
+}
+
+/* GRID LAYOUT */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* Each block */
+.panel {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+/* Panel titles */
+.panel h2 {
+    margin-top: 0;
+    font-size: 1.1em;
+    color: #445921;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 8px;
+}
+
+/* Inputs */
+label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    font-size: 1em;
+}
+
+/* Radio groups */
+.radio-group label {
+    display: block;
+    margin: 6px 0;
+}
+
+/* Submit */
+.actions {
+    grid-column: span 2;
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    background: #962709;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    font-size: 1em;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #7a1f05;
+}
+
+/* Receipt layout */
+.receipt-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.receipt-grid div {
+    background: #fafafa;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.receipt-grid strong {
+    display: block;
+    margin-bottom: 6px;
+}

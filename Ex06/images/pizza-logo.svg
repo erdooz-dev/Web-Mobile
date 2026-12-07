@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Pizza Time logo">
+ <circle cx="60" cy="60" r="56" fill="#a83220"/><circle cx="60" cy="60" r="46" fill="#fff4df" stroke="#f2c66d" stroke-width="4"/>
+ <path d="M27 35 Q62 20 94 37 L63 91 Z" fill="#e8a33a" stroke="#a83220" stroke-width="3"/><path d="M33 39 Q63 28 87 40 L63 82 Z" fill="#c9432d"/>
+ <g fill="#f7d66d"><circle cx="54" cy="47" r="5"/><circle cx="72" cy="52" r="5"/><circle cx="62" cy="67" r="5"/></g>
+ <g fill="#435b3b"><circle cx="45" cy="57" r="3"/><circle cx="77" cy="68" r="3"/></g>
+ <text x="60" y="108" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#fff4df">PIZZA TIME</text>
+</svg>
