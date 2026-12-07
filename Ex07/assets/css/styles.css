@@ -1,0 +1,203 @@
+/* Basic page setup */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 20px;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Main page heading: index.php uses h1 */
+h1 {
+    max-width: 1000px;
+    margin: 38px auto 24px;
+    color: #60a5fa;
+    font-size: 2rem;
+    line-height: 1.2;
+    text-align: center;
+}
+
+/* Comments container and its nested unordered list */
+#list {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 32px;
+}
+
+#list ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#list li {
+    margin: 0 0 14px;
+    padding: 17px 20px;
+    overflow-wrap: anywhere;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-left: 5px solid #3b82f6;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+#list li strong {
+    color: #93c5fd;
+    font-size: 1.05rem;
+}
+
+/* Comment form */
+form {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 40px;
+    padding: 24px;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+/* The current HTML uses spans with class InputClass */
+.InputClass {
+    color: #cbd5e1;
+    font-weight: 600;
+}
+
+form input[type="text"],
+form textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 7px 0 18px;
+    padding: 12px 14px;
+    color: #f8fafc;
+    background-color: #0f172a;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+}
+
+form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+form input[type="text"]::placeholder,
+form textarea::placeholder {
+    color: #94a3b8;
+    opacity: 1;
+}
+
+form input[type="text"]:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.2);
+}
+
+/* Remove the inline black box around the submit button.
+   The !important declarations override the inline styles in index.php. */
+form div[style] {
+    width: auto !important;
+    max-width: max-content;
+    margin: 12px 0 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+}
+
+form input[type="submit"] {
+    display: inline-block;
+    margin: 0;
+    padding: 12px 22px;
+    color: #ffffff;
+    background-color: #2563eb;
+    border: 0;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+form input[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+form input[type="submit"]:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* Footer and home link */
+footer {
+    width: 100%;
+    max-width: 1000px;
+    margin: 30px auto 20px;
+    padding: 20px 10px;
+    color: #94a3b8;
+    border-top: 1px solid #334155;
+    text-align: center;
+}
+
+footer .img_box {
+    margin-top: 14px;
+}
+
+footer img {
+    display: inline-block;
+    width: 48px;
+    height: auto;
+    margin-bottom: 5px;
+}
+
+footer a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #93c5fd;
+    text-decoration: underline;
+}
+
+/* General links */
+a {
+    color: #60a5fa;
+}
+
+a:hover {
+    color: #93c5fd;
+}
+
+/* Smaller screens */
+@media (max-width: 700px) {
+    body {
+        padding: 0 12px;
+    }
+
+    h2 {
+        margin: 26px auto 20px;
+        font-size: 1.7rem;
+    }
+
+    #list li {
+        padding: 14px 16px;
+    }
+
+    form {
+        padding: 18px;
+    }
+
+    footer {
+        padding: 18px 5px;
+    }
+}
